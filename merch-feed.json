@@ -1,0 +1,536 @@
+{
+  "schema": 2,
+  "updatedAt": "2026-12-15T15:40:00+09:00",
+  "sourceStatus": "curated",
+  "checkedAt": "2026-12-15T15:40:00+09:00",
+  "events": [
+    {
+      "id": "hanwha-20261210",
+      "team": "한화",
+      "category": "uniform",
+      "title": "허인서·강백호 플레이어 브랜디드 상품 (20종)",
+      "sourceUrl": "https://www.hanwhaeagles.co.kr/FA/CN/PCFACN02.do?id=1900",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "presale-1",
+          "type": "presale",
+          "channel": "형지엘리트 온라인샵 (eaglesshop.kr)",
+          "sourceUrl": "https://www.hanwhaeagles.co.kr/FA/CN/PCFACN02.do?id=1900",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsAt": "2026-12-10T11:00:00+09:00",
+          "endsAt": "2026-12-15T17:00:00+09:00"
+        }
+      ],
+      "instagramUrl": "https://www.instagram.com/p/Dgtsp8HiMoN/"
+    },
+    {
+      "id": "doosan-20261211",
+      "team": "두산",
+      "category": "goods",
+      "title": "곽빈 골든글러브 기념 상품",
+      "sourceUrl": "https://www.mt.co.kr/sports/2026/12/11/2026121111000989117",
+      "verifiedAt": "2026-12-14T23:59:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "presale-1",
+          "type": "presale",
+          "channel": "베어스하우스 온라인",
+          "sourceUrl": "https://www.instagram.com/p/Dgt1PAfkZiH/",
+          "verifiedAt": "2026-12-14T23:59:00+09:00",
+          "status": "scheduled",
+          "startsAt": "2026-12-11T15:00:00+09:00",
+          "endsAt": "2026-12-17T23:59:00+09:00"
+        }
+      ],
+      "instagramUrl": "https://www.instagram.com/p/Dgt1PAfkZiH/"
+    },
+    {
+      "id": "lotte-20261204",
+      "team": "롯데",
+      "category": "goods",
+      "title": "레이예스 211안타 기념 상품",
+      "sourceUrl": "https://www.lawissue.co.kr/view.php?ud=202612041612432475204ead0791_12",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "announced",
+      "phases": [],
+      "announcedAt": "2026-12-04"
+    },
+    {
+      "id": "kbo-20261030",
+      "team": "KBO",
+      "category": "goods",
+      "title": "2026 한국시리즈 공식 기념상품 (아노락·모자·기념구)",
+      "sourceUrl": "https://www.newspim.com/news/view/20261030001285",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "general-1",
+          "type": "general",
+          "channel": "KBO마켓",
+          "sourceUrl": "https://www.newspim.com/news/view/20261030001285",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-10-30"
+        },
+        {
+          "id": "general-2",
+          "type": "general",
+          "channel": "프로-스펙스 온라인몰",
+          "sourceUrl": "https://www.newspim.com/news/view/20261030001285",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-10-30"
+        }
+      ]
+    },
+    {
+      "id": "kbo-20261105",
+      "team": "KBO",
+      "category": "collab",
+      "title": "야구 국가대표 쌍학흉배 에디션 (11종)",
+      "sourceUrl": "https://www.mydaily.co.kr/page/view/2026110519563102316",
+      "verifiedAt": "2026-12-15T15:40:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "general-1",
+          "type": "general",
+          "channel": "KBO마켓",
+          "sourceUrl": "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12235",
+          "verifiedAt": "2026-12-15T15:40:00+09:00",
+          "status": "scheduled",
+          "startsAt": "2026-11-05T16:00:00+09:00"
+        }
+      ],
+      "brand": "국립박물관문화재단"
+    },
+    {
+      "id": "kbo-20260323",
+      "team": "KBO",
+      "category": "collab",
+      "title": "스타벅스 × KBO 구단별 굿즈 컬렉션",
+      "sourceUrl": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202603230295",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "offline-1",
+          "type": "offline",
+          "channel": "스타벅스 매장 (지역별 연고 구단 중심)",
+          "sourceUrl": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202603230295",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-03-27"
+        },
+        {
+          "id": "general-2",
+          "type": "general",
+          "channel": "스타벅스 온라인",
+          "sourceUrl": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202603230295",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-03-27"
+        }
+      ],
+      "brand": "스타벅스 코리아"
+    },
+    {
+      "id": "lotte-20260317",
+      "team": "롯데",
+      "category": "collab",
+      "title": "세븐일레븐 × 롯데자이언츠 'Go! Giants' 협업 상품 (15종)",
+      "sourceUrl": "https://www.finomy.com/news/articleView.html?idxno=251568",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "offline-1",
+          "type": "offline",
+          "channel": "세븐일레븐 점포",
+          "sourceUrl": "https://www.finomy.com/news/articleView.html?idxno=251568",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-03-25"
+        }
+      ],
+      "brand": "세븐일레븐"
+    },
+    {
+      "id": "kbo-20260327",
+      "team": "KBO",
+      "category": "collab",
+      "title": "CJ온스타일 × KBO 10개 구단 굿즈 (12종)",
+      "sourceUrl": "https://cjnews.cj.net/cj%EC%98%A8%EC%8A%A4%ED%83%80%EC%9D%BC-kbo-%EB%AF%B8%EB%94%94%EC%96%B4%EB%8D%B0%EC%9D%B4-%EA%B5%BF%EC%A6%88-%EB%B6%80%EC%8A%A4-%EC%84%B1%ED%99%A9-%EB%82%B4%EB%8B%AC-9/",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "general-1",
+          "type": "general",
+          "channel": "CJ온스타일 모바일 앱",
+          "sourceUrl": "https://cjnews.cj.net/cj%EC%98%A8%EC%8A%A4%ED%83%80%EC%9D%BC-kbo-%EB%AF%B8%EB%94%94%EC%96%B4%EB%8D%B0%EC%9D%B4-%EA%B5%BF%EC%A6%88-%EB%B6%80%EC%8A%A4-%EC%84%B1%ED%99%A9-%EB%82%B4%EB%8B%AC-9/",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-04-09"
+        }
+      ],
+      "brand": "CJ온스타일"
+    },
+    {
+      "id": "ssg-20260403",
+      "team": "SSG",
+      "category": "collab",
+      "title": "SSG랜더스 × 가나디 콜라보 MD (15종)",
+      "sourceUrl": "https://www.shinsegaegroupnewsroom.com/ssg-landers-collaborates-with-popular-character-ganadi/",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "general-1",
+          "type": "general",
+          "channel": "카카오 선물하기",
+          "sourceUrl": "https://www.shinsegaegroupnewsroom.com/ssg-landers-collaborates-with-popular-character-ganadi/",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsAt": "2026-04-08T11:00:00+09:00"
+        },
+        {
+          "id": "general-2",
+          "type": "general",
+          "channel": "SSG.COM",
+          "sourceUrl": "https://www.shinsegaegroupnewsroom.com/ssg-landers-collaborates-with-popular-character-ganadi/",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsAt": "2026-04-08T15:00:00+09:00"
+        },
+        {
+          "id": "offline-3",
+          "type": "offline",
+          "channel": "랜더스 플래그십 스토어",
+          "sourceUrl": "https://www.shinsegaegroupnewsroom.com/ssg-landers-collaborates-with-popular-character-ganadi/",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsAt": "2026-04-08T16:00:00+09:00"
+        }
+      ],
+      "brand": "가나디"
+    },
+    {
+      "id": "kbo-20260429",
+      "team": "KBO",
+      "category": "collab",
+      "title": "2026 KBO × 메디힐 콜라보레이션",
+      "sourceUrl": "https://www.spochoo.com/news/articleView.html?idxno=123940",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "offline-1",
+          "type": "offline",
+          "channel": "올리브영 일부 매장",
+          "sourceUrl": "https://www.spochoo.com/news/articleView.html?idxno=123940",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-05-01"
+        },
+        {
+          "id": "general-2",
+          "type": "general",
+          "channel": "올리브영 온라인몰",
+          "sourceUrl": "https://www.spochoo.com/news/articleView.html?idxno=123940",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-05-01"
+        }
+      ],
+      "brand": "메디힐"
+    },
+    {
+      "id": "kia-20260503",
+      "team": "KIA",
+      "category": "collab",
+      "title": "세븐일레븐 × KIA 타이거즈 '최강 호랑이즈'",
+      "sourceUrl": "https://www.mt.co.kr/living/2026/05/03/2026050309191762435",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "offline-1",
+          "type": "offline",
+          "channel": "세븐일레븐 점포",
+          "sourceUrl": "https://www.mt.co.kr/living/2026/05/03/2026050309191762435",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-05-13"
+        }
+      ],
+      "brand": "세븐일레븐"
+    },
+    {
+      "id": "kbo-20260526",
+      "team": "KBO",
+      "category": "collab",
+      "title": "2026 카카오프렌즈 × 프로야구단 굿즈",
+      "sourceUrl": "https://www.thelec.kr/news/articleView.html?idxno=57134",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "general-1",
+          "type": "general",
+          "channel": "카카오프렌즈 공식 온라인스토어·카카오 선물하기",
+          "sourceUrl": "https://www.thelec.kr/news/articleView.html?idxno=57134",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-05-26"
+        },
+        {
+          "id": "offline-2",
+          "type": "offline",
+          "channel": "카카오프렌즈 홍대 플래그십 등",
+          "sourceUrl": "https://www.thelec.kr/news/articleView.html?idxno=57134",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-05-26"
+        }
+      ],
+      "brand": "카카오프렌즈"
+    },
+    {
+      "id": "nc-20260617",
+      "team": "NC",
+      "category": "collab",
+      "title": "NC 다이노스 × 도구리 2026 콜라보 상품",
+      "sourceUrl": "https://www.ncdinos.com/dinos/notice/view.do?seq=541946",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "general-1",
+          "type": "general",
+          "channel": "NC 다이노스 온·오프라인 팀스토어",
+          "sourceUrl": "https://www.ncdinos.com/dinos/notice/view.do?seq=541946",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-06-19"
+        },
+        {
+          "id": "offline-2",
+          "type": "offline",
+          "channel": "라커디움 파크 종합운동장역점",
+          "sourceUrl": "https://www.ncdinos.com/dinos/notice/view.do?seq=541946",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-06-19"
+        }
+      ],
+      "brand": "도구리"
+    },
+    {
+      "id": "ssg-20260622",
+      "team": "SSG",
+      "category": "collab",
+      "title": "SSG랜더스 × 핑구 콜라보 상품 (10종)",
+      "sourceUrl": "https://www.ssglanders.com/media/news/detail?idx=19886",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "general-1",
+          "type": "general",
+          "channel": "랜더스샵 by CORE·SSG.COM·카카오톡 선물하기",
+          "sourceUrl": "https://www.ssglanders.com/media/news/detail?idx=19886",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsAt": "2026-06-26T15:00:00+09:00"
+        },
+        {
+          "id": "offline-2",
+          "type": "offline",
+          "channel": "인천SSG랜더스필드 랜더스샵 by CORE (관중 입장 시부터)",
+          "sourceUrl": "https://www.ssglanders.com/media/news/detail?idx=19886",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-06-26"
+        }
+      ],
+      "brand": "핑구"
+    },
+    {
+      "id": "kiwoom-20260702",
+      "team": "키움",
+      "category": "collab",
+      "title": "키움 히어로즈 × 몰티즈 앤 리트리버 (32종)",
+      "sourceUrl": "https://www.mt.co.kr/sports/2026/07/02/2026070216342889219",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "offline-1",
+          "type": "offline",
+          "channel": "고척스카이돔 외부 팝업스토어 (7/3~7/5)",
+          "sourceUrl": "https://www.mt.co.kr/sports/2026/07/02/2026070216342889219",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-07-03"
+        }
+      ],
+      "brand": "몰티즈 앤 리트리버"
+    },
+    {
+      "id": "lg-20260713",
+      "team": "LG",
+      "category": "collab",
+      "title": "LG 트윈스 × 마뗑킴 콜라보 컬렉션",
+      "sourceUrl": "https://www.mt.co.kr/sports/2026/07/13/2026071310140528274",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "general-1",
+          "type": "general",
+          "channel": "네이버 노크잇·네이버 쇼핑라이브",
+          "sourceUrl": "https://www.mt.co.kr/sports/2026/07/13/2026071310140528274",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsAt": "2026-07-20T12:00:00+09:00"
+        },
+        {
+          "id": "offline-2",
+          "type": "offline",
+          "channel": "마뗑킴 성수 플래그십 스토어",
+          "sourceUrl": "https://www.mt.co.kr/sports/2026/07/13/2026071310140528274",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-07-24"
+        }
+      ],
+      "brand": "마뗑킴"
+    },
+    {
+      "id": "ssg-20260724",
+      "team": "SSG",
+      "category": "collab",
+      "title": "미나수 × SSG랜더스 협업 컬렉션 (7종)",
+      "sourceUrl": "https://www.shinsegaegroupnewsroom.com/w-concept-exclusively-launches-minasu-x-ssg-landers-collaboration-collection/",
+      "verifiedAt": "2026-11-30T12:37:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "presale-1",
+          "type": "presale",
+          "channel": "W컨셉·SSG닷컴",
+          "sourceUrl": "https://www.shinsegaegroupnewsroom.com/w-concept-exclusively-launches-minasu-x-ssg-landers-collaboration-collection/",
+          "verifiedAt": "2026-11-30T12:37:00+09:00",
+          "status": "scheduled",
+          "startsAt": "2026-07-24T10:00:00+09:00"
+        },
+        {
+          "id": "offline-2",
+          "type": "offline",
+          "channel": "인천SSG랜더스필드 W CONCEPT DAY·랜더스 플래그십 스토어",
+          "sourceUrl": "https://www.shinsegaegroupnewsroom.com/w-concept-exclusively-launches-minasu-x-ssg-landers-collaboration-collection/",
+          "verifiedAt": "2026-11-30T12:37:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-07-25"
+        }
+      ],
+      "brand": "미나수"
+    },
+    {
+      "id": "kt-20260728",
+      "team": "KT",
+      "category": "collab",
+      "title": "kt wiz × 원피스 브랜드데이 콜라보 상품",
+      "sourceUrl": "https://www.fnnews.com/news/202607281025032852",
+      "verifiedAt": "2026-09-22T17:34:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "general-1",
+          "type": "general",
+          "channel": "kt wiz 온·오프라인 스토어",
+          "sourceUrl": "https://www.fnnews.com/news/202607281025032852",
+          "verifiedAt": "2026-09-22T17:34:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-07-31"
+        }
+      ],
+      "brand": "원피스"
+    },
+    {
+      "id": "samsung-20260806",
+      "team": "삼성",
+      "category": "collab",
+      "title": "삼성 라이온즈 × 에잇세컨즈 콜라보 (약 20종)",
+      "sourceUrl": "https://www.samsunglions.com/m/intro/intro02.asp?act=mview&idx=1017307",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "offline-1",
+          "type": "offline",
+          "channel": "라이온즈파크 팀스토어 (8/8~8/9)",
+          "sourceUrl": "https://www.samsunglions.com/m/intro/intro02.asp?act=mview&idx=1017307",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-08-08"
+        },
+        {
+          "id": "offline-2",
+          "type": "offline",
+          "channel": "에잇세컨즈 12개 매장",
+          "sourceUrl": "https://www.samsunglions.com/m/intro/intro02.asp?act=mview&idx=1017307",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-08-08"
+        },
+        {
+          "id": "general-3",
+          "type": "general",
+          "channel": "SSF샵",
+          "sourceUrl": "https://www.samsunglions.com/m/intro/intro02.asp?act=mview&idx=1017307",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-08-08"
+        }
+      ],
+      "brand": "에잇세컨즈"
+    },
+    {
+      "id": "lg-20260907",
+      "team": "LG",
+      "category": "collab",
+      "title": "LG 트윈스 × 말본 콜라보 (18종)",
+      "sourceUrl": "https://www.starnewskorea.com/sports/2026/09/07/2026090711443039929",
+      "verifiedAt": "2026-12-14T21:10:00+09:00",
+      "status": "scheduled",
+      "phases": [
+        {
+          "id": "general-1",
+          "type": "general",
+          "channel": "LG트윈스 공식 어패럴샵·말본 공식 온라인몰",
+          "sourceUrl": "https://www.starnewskorea.com/sports/2026/09/07/2026090711443039929",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-09-08"
+        },
+        {
+          "id": "offline-2",
+          "type": "offline",
+          "channel": "말본 매장(롯데백화점 잠실·도산·성수·북촌)",
+          "sourceUrl": "https://www.starnewskorea.com/sports/2026/09/07/2026090711443039929",
+          "verifiedAt": "2026-12-14T21:10:00+09:00",
+          "status": "scheduled",
+          "startsOn": "2026-09-08"
+        }
+      ],
+      "brand": "말본"
+    }
+  ]
+}
